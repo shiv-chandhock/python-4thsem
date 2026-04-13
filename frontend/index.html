@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker Pro</title>
+
+    <!-- External Stylesheet: Our custom CSS for styling the entire app -->
+    <link rel="stylesheet" href="src/index.css">
+
+    <!-- Lucide Icons: A lightweight icon library loaded from CDN -->
+    <!-- We use icons like home, coffee, car, trash, etc. in the dashboard -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Main App Container -->
+    <!-- All the page content (login, register, dashboard) is dynamically -->
+    <!-- inserted into this div by our JavaScript code in app.js -->
+    <div id="app"></div>
+
+    <!-- Our main application JavaScript file -->
+    <script src="app.js"></script>
+
+    <!-- Initialize Lucide icons after the page loads -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
